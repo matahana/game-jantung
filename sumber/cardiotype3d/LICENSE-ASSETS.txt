@@ -1,0 +1,15 @@
+Atribusi aset pihak ketiga dalam CardioType 3D
+
+1. Model 3D jantung dan pembuluh darah
+   - "3D Reference Organ for Heart, Male" v1.3
+   - "3D Reference Organ for Blood Vasculature, Male" v1.3
+   Human Reference Atlas (HRA), Human BioMolecular Atlas Program (HuBMAP), NIH Common Fund.
+   Dibuat dari data Visible Human Male, National Library of Medicine.
+   Sumber: https://humanatlas.io/3d-reference-library
+   Lisensi: Creative Commons Attribution 4.0 International (CC BY 4.0)
+   https://creativecommons.org/licenses/by/4.0/
+   Perubahan: sebagian mesh dipilih, disederhanakan (meshoptimizer), dikuantisasi, dan dikompresi.
+
+2. three.js — MIT License, (c) 2010-2024 three.js authors.
+
+3. Atkinson Hyperlegible — Braille Institute of America, SIL Open Font License 1.1.
