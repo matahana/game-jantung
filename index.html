@@ -1,11 +1,43 @@
 <!DOCTYPE html>
 <html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Game Jantung — dr. Laode Muhammadin Matahana, Sp.JP</title>
-<style>body{font-family:Georgia,serif;background:#0f1115;color:#e8e8ea;max-width:720px;margin:0 auto;padding:32px 20px;line-height:1.6}
-h1{color:#ff5a5f}a.card{display:block;background:#171a21;border:1px solid #2a2f3a;border-radius:12px;padding:16px 18px;margin:14px 0;color:inherit;text-decoration:none}
-a.card:hover{border-color:#ff5a5f}a.card b{font-size:1.15em;color:#fff}small{color:#9aa0ac}</style></head>
-<body><h1>♥ Game Jantung</h1>
-<p>Aplikasi belajar jantung dan pembuluh darah, bisa dibuka langsung di browser laptop maupun HP.</p>
-<a class="card" href="cardiotype3d/"><b>CardioType 3D</b><br>Kuis ketik nama anatomi jantung dan pembuluh darah (Indonesia, Inggris, Latin) pada model 3D. <small>v0.1 · anatomi</small></a>
-<p><small>Dibuat oleh dr. Laode Muhammadin Matahana, Sp.JP. Model 3D: Human Reference Atlas (HuBMAP/NIH), CC BY 4.0.</small></p>
-</body></html>
+<meta name="description" content="Aplikasi belajar jantung 3D: Atlas 3D jantung (penyakit jantung bawaan) dan CardioType 3D (kuis anatomi).">
+<style>
+:root{--bg:#0f1115;--card:#171a21;--line:#2a2f3a;--red:#ff5a5f;--mut:#9aa0ac}
+*{box-sizing:border-box}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:radial-gradient(900px 500px at 50% -10%,#2a1216,var(--bg));background-color:var(--bg);color:#e8e8ea;margin:0;min-height:100vh;line-height:1.55}
+main{max-width:920px;margin:0 auto;padding:40px 20px 28px}
+h1{font-size:clamp(28px,5vw,40px);margin:0 0 6px;color:#fff}h1 span{color:var(--red)}
+.sub{color:var(--mut);margin:0 0 28px;max-width:60ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+a.card{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;color:inherit;text-decoration:none;transition:.18s}
+a.card:hover,a.card:focus-visible{border-color:var(--red);transform:translateY(-3px);box-shadow:0 10px 30px #0008;outline:none}
+.ic{font-size:34px;line-height:1;margin-bottom:12px}
+.card b{font-size:1.25em;color:#fff}
+.tag{display:inline-block;font-size:.72em;padding:2px 9px;border-radius:99px;background:#2a1a1d;color:#ff8a8e;margin-left:8px;vertical-align:middle}
+.card p{margin:10px 0 14px;color:#c9ccd3;font-size:.96em}
+ul{margin:0 0 16px;padding-left:18px;color:var(--mut);font-size:.9em}
+.go{margin-top:auto;color:var(--red);font-weight:600}
+footer{margin-top:34px;color:var(--mut);font-size:.82em;border-top:1px solid var(--line);padding-top:16px}
+footer a{color:var(--mut)}
+</style></head>
+<body><main>
+<h1><span>♥</span> Game Jantung</h1>
+<p class="sub">Belajar jantung dan pembuluh darah dalam 3D, langsung di browser laptop maupun HP. Pilih aplikasi:</p>
+<div class="grid">
+<a class="card" href="atlas-3d-jantung/">
+<div class="ic">🫀</div>
+<b>Atlas 3D jantung<span class="tag">v2 · realtime</span></b>
+<p>Jantung berdenyut yang bisa diubah langsung menjadi penyakit jantung bawaan, lengkap dengan penjelasan otomatis.</p>
+<ul><li>Normal, ASD, VSD, PDA, Tetralogi Fallot, TGA</li><li>Slider ukuran defek, deviasi septum, tukar aorta dan arteri pulmonalis</li><li>Warna oksigenasi, transparansi, sudut pandang septum</li></ul>
+<span class="go">Buka atlas →</span></a>
+<a class="card" href="cardiotype3d/">
+<div class="ic">⌨️</div>
+<b>CardioType 3D<span class="tag">v0.1 · kuis</span></b>
+<p>Kuis ketik nama anatomi jantung dan pembuluh darah pada model 3D transparan.</p>
+<ul><li>Nama Indonesia, Inggris, dan Latin</li><li>Skor 0–100, review berjarak, mode kelas</li><li>Bisa dipasang sebagai PWA dan dipakai offline</li></ul>
+<span class="go">Mulai kuis →</span></a>
+</div>
+<footer>Dibuat oleh dr. Laode Muhammadin Matahana, Sp.JP. Edukasi umum, bukan pengganti pemeriksaan dokter.<br>
+Atlas 3D jantung: model BodyParts3D, © The Database Center for Life Science, CC BY 4.0. CardioType 3D: Human Reference Atlas (HuBMAP/NIH), CC BY 4.0.</footer>
+</main></body></html>

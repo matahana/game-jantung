@@ -4,6 +4,7 @@ Aplikasi pembelajaran jantung dan pembuluh darah.
 
 | Aplikasi | Keterangan | Buka |
 |---|---|---|
+| **Atlas 3D jantung** | Editor 3D realtime: Normal, ASD, VSD, PDA, ToF, TGA | https://matahana.github.io/game-jantung/atlas-3d-jantung/ |
 | **CardioType 3D** v0.1 | Kuis ketik nama anatomi (ID/EN/Latin) pada model 3D transparan; skor 0–100, review berjarak, mode kelas | https://matahana.github.io/game-jantung/cardiotype3d/ |
 
 ## Struktur
